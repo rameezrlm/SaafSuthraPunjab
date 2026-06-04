@@ -1,0 +1,15 @@
+# Dependency directories
+node_modules/
+
+# Environment variables
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.ipynb
+chroma_db/
+
+# Ignored subfolders
+relife/
